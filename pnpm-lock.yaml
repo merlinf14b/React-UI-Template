@@ -98,8 +98,8 @@ importers:
         specifier: 0.5.8
         version: 0.5.8(eslint@10.16.0(jiti@2.7.0))
       eslint-plugin-storybook:
-        specifier: 10.6.8
-        version: 10.6.8(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
+        specifier: 11.0.0
+        version: 11.0.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
       globals:
         specifier: 17.15.0
         version: 17.15.0
@@ -1895,8 +1895,8 @@ packages:
     peerDependencies:
       eslint: ^9 || ^10
 
-  eslint-plugin-storybook@10.6.8:
-    resolution: {integrity: sha512-H+v2hkMdYCDfxV/cp54PSUkLZCq/AWfzBZFFdgK3J7FVV11kxTtsnuI4sLxjMTIwVZCYjCw/GwzH4VQmKSE/Vw==}
+  eslint-plugin-storybook@11.0.0:
+    resolution: {integrity: sha512-aZUDZdNHmRaiG6TPzTO/3r4K6Jhwx2HEW8SB2nDXcfzRymYhrI7fxF7cU2LQKN2I8Rz4PoGNE/J69A29Ms6gag==}
     peerDependencies:
       eslint: '>=8'
 
@@ -4598,7 +4598,7 @@ snapshots:
     dependencies:
       eslint: 10.16.0(jiti@2.7.0)
 
-  eslint-plugin-storybook@10.6.8(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3):
+  eslint-plugin-storybook@11.0.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3):
     dependencies:
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
